@@ -13,6 +13,7 @@
 }
 
 .categories {
+  padding-inline-start: 4px;
   padding-inline-end: var(--mantine-spacing-md);
 
   &:first-of-type {
